@@ -80,7 +80,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -396,7 +396,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1078,7 +1078,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1348,7 +1348,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1390,7 +1390,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1615,7 +1615,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1649,7 +1649,7 @@
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
       "supersedes": "ctr-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1908,7 +1908,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
@@ -1975,7 +1975,7 @@
       ],
       "schema": "smartagency.contract/1",
       "subject": "agent-1",
-      "version": "1.0.0"
+      "version": "0.1.1"
      },
      "signature": {
       "alg": "ed25519",
