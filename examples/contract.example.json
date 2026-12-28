@@ -1,7 +1,7 @@
 {
  "schema": "smartagency.contract/1",
  "id": "ctr-research-1",
- "version": "0.1.1",
+ "version": "0.1.0",
  "issuer": "ed25519:00000000000000000000000000000000",
  "subject": "iaiso://agent/research-1",
  "roles": [
