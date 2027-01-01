@@ -12,6 +12,24 @@ Keywords: agent registry · signed status ledger · multi-agent coordination · 
 
 ---
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **sf-smartagency** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** [sf-smartfabric](https://github.com/SmartTasksOrg/sf-smartfabric)
+
+**Dependent repos that build on it (downstream):** [IAISO](https://github.com/SmartTasksOrg/IAISO)
+
+```mermaid
+flowchart TD
+  sf_smartfabric([sf-smartfabric]) --> sf_smartagency
+  sf_smartagency([sf-smartagency]):::self
+  sf_smartagency --> IAISO([IAISO])
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## 🔎 Symptoms you may be seeing
 
 - Different parts of the fleet **disagree about an agent's status** or who's authoritative.
